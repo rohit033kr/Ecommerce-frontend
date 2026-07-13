@@ -55,3 +55,7 @@ export const refundOrder = async (id) => {
   const { data } = await api.post(`/orders/${id}/refund`);
   return data;
 };
+export const fetchAnalytics = async () => {
+  const { data } = await api.get("/orders/admin/analytics");
+  return data;
+};

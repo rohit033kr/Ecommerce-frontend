@@ -12,6 +12,7 @@ import AdminCategories from "./pages/admin/AdminCategories";
 import ProtectedRoute from "./components/ProtectedRoute";
 import AdminOrders from "./pages/admin/AdminOrders";
 import AdminLowStock from "./pages/admin/AdminLowStock";
+import AdminOverview from "./pages/admin/AdminOverview";
 
 function App() {
   return (
@@ -30,7 +31,7 @@ function App() {
           path="/admin"
           element={
             <ProtectedRoute adminOnly>
-              <Navigate to="/admin/products" replace />
+              <AdminOverview />
             </ProtectedRoute>
           }
         />
